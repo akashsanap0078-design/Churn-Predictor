@@ -1,0 +1,16 @@
+tenure,MonthlyCharges,TotalCharges,Contract,InternetService,PaymentMethod,gender,SeniorCitizen,Partner,Dependents,PhoneService,MultipleLines,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,PaperlessBilling
+2,89.45,178.90,Month-to-month,Fiber optic,Electronic check,Male,0,No,No,Yes,No,No,No,No,No,Yes,Yes,Yes
+1,95.20,95.20,Month-to-month,Fiber optic,Electronic check,Female,1,No,No,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+3,75.60,226.80,Month-to-month,Fiber optic,Mailed check,Male,0,No,No,Yes,No,No,No,Yes,No,No,Yes,Yes
+72,55.30,3981.60,Two year,DSL,Bank transfer (automatic),Female,0,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,No
+58,49.75,2885.50,Two year,DSL,Credit card (automatic),Male,0,Yes,Yes,No,No phone service,Yes,Yes,Yes,Yes,No,No,No
+65,20.15,1309.75,Two year,No,Bank transfer (automatic),Female,0,Yes,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,No
+48,85.10,4084.80,One year,Fiber optic,Credit card (automatic),Male,0,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,No,No
+5,99.80,499.00,Month-to-month,Fiber optic,Electronic check,Female,1,No,No,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+12,79.50,954.00,Month-to-month,Fiber optic,Electronic check,Male,0,No,No,Yes,No,No,Yes,No,No,No,No,Yes
+55,44.20,2431.00,One year,DSL,Bank transfer (automatic),Female,0,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,No
+70,19.85,1389.50,Two year,No,Mailed check,Male,1,Yes,No,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,No
+6,91.30,547.80,Month-to-month,Fiber optic,Electronic check,Female,0,No,No,Yes,Yes,No,No,No,No,Yes,Yes,Yes
+34,62.40,2121.60,One year,DSL,Credit card (automatic),Male,0,No,No,Yes,No,Yes,Yes,No,Yes,No,No,Yes
+80,25.10,2008.00,Two year,No,Bank transfer (automatic),Female,0,Yes,Yes,No,No phone service,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,No
+4,84.60,338.40,Month-to-month,Fiber optic,Electronic check,Male,1,No,No,Yes,No,No,No,No,No,No,Yes,Yes
